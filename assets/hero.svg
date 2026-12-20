@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Vikas Chauhan - Full-Stack Software Engineer">
+  <defs>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#0A0A0A" opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer Hard Offset Shadow -->
+  <rect x="14" y="14" width="874" height="272" rx="0" fill="#0A0A0A"/>
+
+  <!-- Main Cream Card -->
+  <rect x="6" y="6" width="874" height="272" rx="0" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="4"/>
+  <rect x="8" y="8" width="870" height="268" fill="url(#dots)"/>
+
+  <!-- Window Top Bar -->
+  <rect x="6" y="6" width="874" height="42" fill="#0A0A0A"/>
+  <circle cx="28" cy="27" r="7" fill="#FB7185"/>
+  <circle cx="52" cy="27" r="7" fill="#FDE047"/>
+  <circle cx="76" cy="27" r="7" fill="#A3E635"/>
+  <text x="102" y="32" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#FFFDF5" letter-spacing="1.5">A-4-ATOM // PROFILE.DEV</text>
+
+  <!-- Top Right Status Pill -->
+  <rect x="626" y="15" width="238" height="24" fill="#A3E635"/>
+  <text x="745" y="31" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#0A0A0A" letter-spacing="0.6">● BUILDING COOL THINGS</text>
+
+  <!-- Subtle Geometric Accent Blocks -->
+  <rect x="572" y="64" width="14" height="14" fill="#FB7185" stroke="#0A0A0A" stroke-width="2.5"/>
+  <rect x="546" y="238" width="18" height="18" fill="#FDE047" stroke="#0A0A0A" stroke-width="2.5"/>
+
+  <!-- Giant Name -->
+  <text x="38" y="124" font-family="'Segoe UI', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="900" fill="#0A0A0A" letter-spacing="-1.5">VIKAS CHAUHAN</text>
+
+  <!-- Brutalist Role Pill with Offset Shadow -->
+  <rect x="44" y="148" width="444" height="44" fill="#0A0A0A"/>
+  <rect x="38" y="142" width="444" height="44" fill="#67E8F9" stroke="#0A0A0A" stroke-width="3.5"/>
+  <text x="260" y="170" text-anchor="middle" font-family="'Segoe UI', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="900" fill="#0A0A0A" letter-spacing="0.8">FULL-STACK SOFTWARE ENGINEER</text>
+
+  <!-- Stack Highlight Line -->
+  <rect x="42" y="206" width="110" height="30" fill="#FDE047" stroke="#0A0A0A" stroke-width="2.5"/>
+  <text x="97" y="226" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="13" font-weight="800" fill="#0A0A0A">.NET 10 / 8</text>
+
+  <text x="166" y="226" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="900" fill="#0A0A0A">×</text>
+
+  <rect x="188" y="206" width="166" height="30" fill="#FB7185" stroke="#0A0A0A" stroke-width="2.5"/>
+  <text x="271" y="226" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="13" font-weight="800" fill="#0A0A0A">REACT / MOBILE</text>
+
+  <text x="368" y="226" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="900" fill="#0A0A0A">×</text>
+
+  <rect x="390" y="206" width="92" height="30" fill="#A3E635" stroke="#0A0A0A" stroke-width="2.5"/>
+  <text x="436" y="226" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="13" font-weight="800" fill="#0A0A0A">AZURE</text>
+
+  <text x="40" y="261" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12.5" font-weight="700" fill="#0A0A0A">NEW DELHI, INDIA  ·  WEB  ·  MOBILE  ·  CLOUD  ·  OPEN SOURCE</text>
+
+  <!-- Right Column: Brutalist Identity Stickers -->
+  <!-- Sticker 1 -->
+  <g transform="translate(612, 70) rotate(2)">
+    <rect x="6" y="6" width="234" height="58" fill="#0A0A0A"/>
+    <rect x="0" y="0" width="234" height="58" fill="#FDE047" stroke="#0A0A0A" stroke-width="3.5"/>
+    <text x="16" y="34" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="25" font-weight="900" fill="#0A0A0A">FULL-STACK</text>
+    <text x="16" y="50" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" fill="#0A0A0A">END-TO-END PRODUCT BUILDER</text>
+  </g>
+
+  <!-- Sticker 2 -->
+  <g transform="translate(604, 140) rotate(-1.5)">
+    <rect x="6" y="6" width="238" height="58" fill="#0A0A0A"/>
+    <rect x="0" y="0" width="238" height="58" fill="#A3E635" stroke="#0A0A0A" stroke-width="3.5"/>
+    <text x="16" y="34" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="25" font-weight="900" fill="#0A0A0A">SHIPPING</text>
+    <text x="16" y="50" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" fill="#0A0A0A">WEB APPS · iOS · CLOUD APIS</text>
+  </g>
+
+  <!-- Sticker 3 -->
+  <g transform="translate(614, 206) rotate(1)">
+    <rect x="6" y="6" width="232" height="54" fill="#0A0A0A"/>
+    <rect x="0" y="0" width="232" height="54" fill="#FB7185" stroke="#0A0A0A" stroke-width="3.5"/>
+    <text x="16" y="32" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0A0A0A">★ 64+ OSS</text>
+    <text x="16" y="47" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" fill="#0A0A0A">OPEN SOURCE · COPILOTKEYREMAP</text>
+  </g>
+</svg>

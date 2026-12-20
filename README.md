@@ -1,36 +1,58 @@
-[![An image of @a4atom's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/a4atom)](https://holopin.io/@a4atom)
-[Personal Portfolio](https://www.vikaschauhan.vercel.app/)
-<h1 align="center">Hi 👋, I'm Vikas Chauhan</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
-<img align="right" alt="coding gif" width="400" src="https://i.pinimg.com/originals/e8/f4/53/e8f453469a3ec97ecd354df465d73913.gif" >
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=a-4-atom&label=Profile%20views&color=0e75b6&style=flat" alt="a-4-atom" /> </p>
-
-<p align="left"> <a href="https://twitter.com/a_4_atom" target="blank"><img src="https://img.shields.io/twitter/follow/a_4_atom?logo=twitter&style=for-the-badge" alt="a_4_atom" /></a> </p>
-
-- 🔭 I’m currently working on [My Portfolio](https://vikaschauhan.vercel.app/)
-
-- 🌱 I’m currently learning **Testing with Jest and some backend stuff.**
-
-- 👨‍💻 All of my projects are available at [https://vikaschauhan.vercel.app/](https://vikaschauhan.vercel.app/)
-
-- 💬 Ask me about **Next.js, React, framer-motion, Sanity CMS**
-
-- 📫 How to reach me **vikaschauhanbca009@gmail.com**
-
-- 📄 Know about my experiences [https://drive.google.com/file/d/1UcrpCaZagYpq3QJrMmkUOlt_rjZL-BoV/view?usp=sharing](https://drive.google.com/file/d/1DEnZ78ZlN_VcRvGklx5kxVnHd8aCTXwU/view?usp=sharing)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/a_4_atom" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="a_4_atom" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/vikas-chauhan-232182136" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="vikas-chauhan-232182136" height="30" width="40" /></a>
-<a href="https://instagram.com/a.4.atom" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="a.4.atom" height="30" width="40" /></a>
-<a href="https://discord.gg/4FMDNbuuv3" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="4FMDNbuuv3" height="30" width="40" /></a>
+<p align="center">
+  <img src="./assets/hero.svg" alt="Vikas Chauhan - Full-Stack Software Engineer" width="100%" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://svelte.dev" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Svelte_Logo.svg" alt="svelte" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://vikaschauhan.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE-FDE047?style=for-the-badge&logo=vercel&logoColor=FDE047&labelColor=0A0A0A" alt="Portfolio" /></a>
+  <a href="YOUR_RESUME_LINK"><img src="https://img.shields.io/badge/RESUME-PDF-67E8F9?style=for-the-badge&logo=adobeacrobatreader&logoColor=67E8F9&labelColor=0A0A0A" alt="Resume" /></a>
+  <a href="https://linkedin.com/in/vikas-chauhan-dev"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-A3E635?style=for-the-badge&logo=linkedin&logoColor=A3E635&labelColor=0A0A0A" alt="LinkedIn" /></a>
+  <a href="mailto:vikaschauhan2626@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY_HI-FB7185?style=for-the-badge&logo=gmail&logoColor=FB7185&labelColor=0A0A0A" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=a-4-atom&label=VIEWS&color=E11D48&labelColor=0A0A0A&style=for-the-badge" alt="Profile views" />
+</p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=a-4-atom&show_icons=true&locale=en&layout=compact" alt="a-4-atom" /></p>
+<br />
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=a-4-atom&" alt="a-4-atom" /></p>
+<p align="center">
+  <img src="./assets/experience.svg" alt="Experience at Symbiotic Consulting Group" width="100%" />
+</p>
+
+<br />
+
+<p align="center">
+  <img src="./assets/projects.svg" alt="Featured Projects and Open Source" width="100%" />
+</p>
+
+<p align="center">
+  <a href="YOUR_PACELENS_DEMO_URL"><img src="https://img.shields.io/badge/PACELENS-LIVE_DEMO-67E8F9?style=for-the-badge&labelColor=0A0A0A" alt="PaceLens Live Demo" /></a>
+  <a href="YOUR_TICKETDESK_DEMO_URL"><img src="https://img.shields.io/badge/TICKETDESK-LIVE_DEMO-FDE047?style=for-the-badge&labelColor=0A0A0A" alt="TicketDesk Live Demo" /></a>
+  <a href="YOUR_COPILOTKEYREMAP_REPO_URL"><img src="https://img.shields.io/badge/COPILOTKEYREMAP-★_64+_REPO-FB7185?style=for-the-badge&labelColor=0A0A0A" alt="CopilotKeyRemap Repository" /></a>
+</p>
+
+<br />
+
+<p align="center">
+  <img src="./assets/tech-stack.svg" alt="Tech Arsenal" width="100%" />
+</p>
+
+<br />
+
+<p align="center">
+  <img src="./assets/stats-header.svg" alt="GitHub Stats" width="100%" />
+</p>
+
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="54%">
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=a-4-atom&background=FFFDF5&border=0A0A0A&border_radius=0&stroke=0A0A0A&ring=0A0A0A&fire=FB7185&currStreakNum=0A0A0A&sideNums=0A0A0A&currStreakLabel=0A0A0A&sideLabels=0A0A0A&dates=525252&excludeDaysLabel=0A0A0A" alt="GitHub Streak" width="100%" />
+    </td>
+    <td align="center" width="46%">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=a-4-atom&layout=compact&bg_color=FFFDF5&border_color=0A0A0A&border_radius=0&title_color=0A0A0A&text_color=0A0A0A&icon_color=0A0A0A" alt="Top Languages" width="100%" />
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<p align="center">
+  <img src="./assets/footer.svg" alt="Let's build something bold." width="100%" />
+</p>

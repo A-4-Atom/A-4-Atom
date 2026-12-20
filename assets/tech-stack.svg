@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 318" width="900" height="318" role="img" aria-label="Tech Stack Bento Grid">
+  <!-- Section Header Pill -->
+  <rect x="12" y="12" width="234" height="40" fill="#0A0A0A"/>
+  <rect x="6" y="6" width="234" height="40" fill="#FDE047" stroke="#0A0A0A" stroke-width="3.5"/>
+  <text x="24" y="33" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="19" font-weight="900" fill="#0A0A0A" letter-spacing="0.6">TECH ARSENAL</text>
+
+  <!-- BOX 1: Languages & Runtimes -->
+  <rect x="14" y="68" width="424" height="110" fill="#0A0A0A"/>
+  <rect x="6" y="60" width="424" height="110" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="3.5"/>
+  <rect x="6" y="60" width="424" height="34" fill="#FDE047" stroke="#0A0A0A" stroke-width="3.5"/>
+  <text x="20" y="83" font-family="'Cascadia Code', Consolas, monospace" font-size="13" font-weight="900" fill="#0A0A0A">01 // LANGUAGES &amp; RUNTIMES</text>
+
+  <!-- Row 1 Pills -->
+  <rect x="20" y="106" width="54" height="28" fill="#512BD4" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="47" y="125" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#FFFFFF">C#</text>
+
+  <rect x="82" y="106" width="102" height="28" fill="#3178C6" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="133" y="125" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#FFFFFF">TypeScript</text>
+
+  <rect x="192" y="106" width="102" height="28" fill="#F7DF1E" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="243" y="125" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#0A0A0A">JavaScript</text>
+
+  <rect x="302" y="106" width="56" height="28" fill="#4479A1" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="330" y="125" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#FFFFFF">SQL</text>
+
+  <!-- Row 2 Pills -->
+  <rect x="20" y="140" width="106" height="24" fill="#0A0A0A"/>
+  <text x="73" y="156" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="800" fill="#FFFDF5">.NET 10 / 8</text>
+
+  <rect x="134" y="140" width="84" height="24" fill="#A3E635" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="176" y="156" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="800" fill="#0A0A0A">Node.js</text>
+
+  <!-- BOX 2: Frontend & Mobile -->
+  <rect x="462" y="68" width="424" height="110" fill="#0A0A0A"/>
+  <rect x="454" y="60" width="424" height="110" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="3.5"/>
+  <rect x="454" y="60" width="424" height="34" fill="#67E8F9" stroke="#0A0A0A" stroke-width="3.5"/>
+  <text x="468" y="83" font-family="'Cascadia Code', Consolas, monospace" font-size="13" font-weight="900" fill="#0A0A0A">02 // FRONTEND &amp; MOBILE</text>
+
+  <!-- Row 1 Pills -->
+  <rect x="468" y="106" width="76" height="28" fill="#0A0A0A"/>
+  <text x="506" y="125" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#67E8F9">React</text>
+
+  <rect x="552" y="106" width="122" height="28" fill="#67E8F9" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="613" y="125" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#0A0A0A">React Native</text>
+
+  <rect x="682" y="106" width="66" height="28" fill="#0A0A0A"/>
+  <text x="715" y="125" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#FFFDF5">Expo</text>
+
+  <rect x="756" y="106" width="78" height="28" fill="#512BD4" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="795" y="125" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#FFFFFF">Blazor</text>
+
+  <!-- Row 2 Pills -->
+  <rect x="468" y="140" width="88" height="24" fill="#FDE047" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="512" y="156" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="800" fill="#0A0A0A">Zustand</text>
+
+  <rect x="564" y="140" width="118" height="24" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="623" y="156" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="800" fill="#0A0A0A">Web Workers</text>
+
+  <!-- BOX 3: Backend & Cloud -->
+  <rect x="14" y="198" width="424" height="110" fill="#0A0A0A"/>
+  <rect x="6" y="190" width="424" height="110" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="3.5"/>
+  <rect x="6" y="190" width="424" height="34" fill="#A3E635" stroke="#0A0A0A" stroke-width="3.5"/>
+  <text x="20" y="213" font-family="'Cascadia Code', Consolas, monospace" font-size="13" font-weight="900" fill="#0A0A0A">03 // BACKEND &amp; CLOUD</text>
+
+  <!-- Row 1 Pills -->
+  <rect x="20" y="236" width="114" height="28" fill="#512BD4" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="77" y="255" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="800" fill="#FFFFFF">ASP.NET Core</text>
+
+  <rect x="142" y="236" width="76" height="28" fill="#0A0A0A"/>
+  <text x="180" y="255" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#FFFDF5">Fastify</text>
+
+  <rect x="226" y="236" width="94" height="28" fill="#A3E635" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="273" y="255" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="800" fill="#0A0A0A">REST APIs</text>
+
+  <rect x="328" y="236" width="72" height="28" fill="#0078D4" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="364" y="255" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#FFFFFF">Azure</text>
+
+  <!-- Row 2 Pills -->
+  <rect x="20" y="270" width="94" height="24" fill="#67E8F9" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="67" y="286" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#0A0A0A">Functions</text>
+
+  <rect x="122" y="270" width="98" height="24" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="171" y="286" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#0A0A0A">Event Grid</text>
+
+  <rect x="228" y="270" width="110" height="24" fill="#FDE047" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="283" y="286" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#0A0A0A">Blob Storage</text>
+
+  <!-- BOX 4: Databases, DevOps & Testing -->
+  <rect x="462" y="198" width="424" height="110" fill="#0A0A0A"/>
+  <rect x="454" y="190" width="424" height="110" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="3.5"/>
+  <rect x="454" y="190" width="424" height="34" fill="#FB7185" stroke="#0A0A0A" stroke-width="3.5"/>
+  <text x="468" y="213" font-family="'Cascadia Code', Consolas, monospace" font-size="13" font-weight="900" fill="#0A0A0A">04 // DATA, DEVOPS &amp; TESTING</text>
+
+  <!-- Row 1 Pills -->
+  <rect x="468" y="236" width="96" height="28" fill="#CC2927" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="516" y="255" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="800" fill="#FFFFFF">SQL Server</text>
+
+  <rect x="572" y="236" width="96" height="28" fill="#0078D4" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="620" y="255" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="800" fill="#FFFFFF">Cosmos DB</text>
+
+  <rect x="676" y="236" width="76" height="28" fill="#67E8F9" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="714" y="255" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="800" fill="#0A0A0A">Docker</text>
+
+  <rect x="760" y="236" width="104" height="28" fill="#0A0A0A"/>
+  <text x="812" y="255" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#FFFDF5">Azure DevOps</text>
+
+  <!-- Row 2 Pills -->
+  <rect x="468" y="270" width="100" height="24" fill="#FDE047" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="518" y="286" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#0A0A0A">GH Actions</text>
+
+  <rect x="576" y="270" width="66" height="24" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="609" y="286" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#0A0A0A">Bicep</text>
+
+  <rect x="650" y="270" width="54" height="24" fill="#0A0A0A"/>
+  <text x="677" y="286" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#A3E635">EAS</text>
+
+  <rect x="712" y="270" width="128" height="24" fill="#A3E635" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="776" y="286" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#0A0A0A">Playwright E2E</text>
+</svg>

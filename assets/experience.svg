@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-label="What I Do - Software Developer">
+  <!-- Outer Card Shadow -->
+  <rect x="14" y="14" width="874" height="222" fill="#0A0A0A"/>
+  <!-- Outer Card -->
+  <rect x="6" y="6" width="874" height="222" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="4"/>
+
+  <!-- Header Bar -->
+  <rect x="6" y="6" width="874" height="50" fill="#FDE047" stroke="#0A0A0A" stroke-width="4"/>
+  <text x="26" y="38" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0A0A0A" letter-spacing="0.4">CURRENTLY // SYMBIOTIC CONSULTING GROUP</text>
+  <rect x="668" y="16" width="196" height="30" fill="#0A0A0A"/>
+  <text x="766" y="36" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="12.5" font-weight="800" fill="#FFFDF5">SEP 2025 – PRESENT</text>
+
+  <!-- Subhead Line -->
+  <text x="26" y="79" font-family="'Cascadia Code', Consolas, monospace" font-size="13" font-weight="800" fill="#0A0A0A">SOFTWARE DEVELOPER  ·  BUILDING ACROSS WEB, MOBILE &amp; CLOUD</text>
+
+  <!-- Pillar 1 -->
+  <rect x="30" y="98" width="262" height="114" fill="#0A0A0A"/>
+  <rect x="24" y="92" width="262" height="114" fill="#67E8F9" stroke="#0A0A0A" stroke-width="3"/>
+  <text x="40" y="118" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="15" font-weight="900" fill="#0A0A0A">WEB &amp; BACKEND</text>
+  <line x1="40" y1="126" x2="270" y2="126" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="40" y="146" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0A0A0A">Building reliable web apps,</text>
+  <text x="40" y="164" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0A0A0A">clean APIs, and internal</text>
+  <text x="40" y="182" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0A0A0A">tools built to scale.</text>
+  <text x="40" y="198" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="800" fill="#0A0A0A">.NET · BLAZOR · SQL SERVER</text>
+
+  <!-- Pillar 2 -->
+  <rect x="322" y="98" width="262" height="114" fill="#0A0A0A"/>
+  <rect x="316" y="92" width="262" height="114" fill="#A3E635" stroke="#0A0A0A" stroke-width="3"/>
+  <text x="332" y="118" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="15" font-weight="900" fill="#0A0A0A">MOBILE ENGINEERING</text>
+  <line x1="332" y1="126" x2="562" y2="126" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="332" y="146" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0A0A0A">Crafting smooth, dependable</text>
+  <text x="332" y="164" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0A0A0A">mobile experiences focused</text>
+  <text x="332" y="182" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0A0A0A">on everyday usability.</text>
+  <text x="332" y="198" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="800" fill="#0A0A0A">REACT NATIVE · EXPO · ZUSTAND</text>
+
+  <!-- Pillar 3 -->
+  <rect x="614" y="98" width="256" height="114" fill="#0A0A0A"/>
+  <rect x="608" y="92" width="256" height="114" fill="#FB7185" stroke="#0A0A0A" stroke-width="3"/>
+  <text x="624" y="118" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="15" font-weight="900" fill="#0A0A0A">TESTING &amp; DEVOPS</text>
+  <line x1="624" y1="126" x2="848" y2="126" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="624" y="146" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0A0A0A">Automating builds, releases,</text>
+  <text x="624" y="164" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0A0A0A">and end-to-end testing to</text>
+  <text x="624" y="182" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0A0A0A">ship fast with confidence.</text>
+  <text x="624" y="198" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="800" fill="#0A0A0A">PLAYWRIGHT · DOCKER · CI/CD</text>
+</svg>
