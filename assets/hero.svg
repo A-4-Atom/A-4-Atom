@@ -1,4 +1,67 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Vikas Chauhan - Full-Stack Software Engineer">
+  <style>
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: ping 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+    }
+    .pulse-dot {
+      animation: blinkSoft 2s ease-in-out infinite;
+    }
+    .cursor {
+      animation: blinkStep 1s steps(1, end) infinite;
+    }
+    .float-1 {
+      animation: floatY 3.6s ease-in-out infinite;
+    }
+    .float-2 {
+      animation: floatY 4.1s ease-in-out 0.6s infinite;
+    }
+    .float-3 {
+      animation: floatY 3.8s ease-in-out 1.2s infinite;
+    }
+    .accent-a {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: bobSpin 5s ease-in-out infinite;
+    }
+    .accent-b {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: bobSpinRev 6s ease-in-out infinite;
+    }
+    @keyframes ping {
+      0%   { transform: scale(1); opacity: 0.9; }
+      75%  { transform: scale(2.4); opacity: 0; }
+      100% { transform: scale(2.4); opacity: 0; }
+    }
+    @keyframes blinkSoft {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    @keyframes blinkStep {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes bobSpin {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-6px) rotate(12deg); }
+    }
+    @keyframes bobSpinRev {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(5px) rotate(-14deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-ring, .pulse-dot, .cursor, .float-1, .float-2, .float-3, .accent-a, .accent-b {
+        animation: none !important;
+      }
+    }
+  </style>
+
   <defs>
     <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.4" fill="#0A0A0A" opacity="0.14"/>
@@ -18,14 +81,17 @@
   <circle cx="52" cy="27" r="7" fill="#FDE047"/>
   <circle cx="76" cy="27" r="7" fill="#A3E635"/>
   <text x="102" y="32" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#FFFDF5" letter-spacing="1.5">A-4-ATOM // PROFILE.DEV</text>
+  <rect class="cursor" x="328" y="19" width="9" height="16" fill="#FDE047"/>
 
-  <!-- Top Right Status Pill -->
+  <!-- Top Right Status Pill with Live Pulsing Dot -->
   <rect x="626" y="15" width="238" height="24" fill="#A3E635"/>
-  <text x="745" y="31" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#0A0A0A" letter-spacing="0.6">● BUILDING COOL THINGS</text>
+  <circle class="pulse-ring" cx="645" cy="27" r="4.5" fill="#0A0A0A"/>
+  <circle class="pulse-dot" cx="645" cy="27" r="4" fill="#0A0A0A"/>
+  <text x="752" y="31" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#0A0A0A" letter-spacing="0.6">BUILDING COOL THINGS</text>
 
-  <!-- Subtle Geometric Accent Blocks -->
-  <rect x="572" y="64" width="14" height="14" fill="#FB7185" stroke="#0A0A0A" stroke-width="2.5"/>
-  <rect x="546" y="238" width="18" height="18" fill="#FDE047" stroke="#0A0A0A" stroke-width="2.5"/>
+  <!-- Floating Geometric Accent Blocks -->
+  <rect class="accent-a" x="572" y="64" width="14" height="14" fill="#FB7185" stroke="#0A0A0A" stroke-width="2.5"/>
+  <rect class="accent-b" x="546" y="238" width="18" height="18" fill="#FDE047" stroke="#0A0A0A" stroke-width="2.5"/>
 
   <!-- Giant Name -->
   <text x="38" y="124" font-family="'Segoe UI', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="900" fill="#0A0A0A" letter-spacing="-1.5">VIKAS CHAUHAN</text>
@@ -51,28 +117,34 @@
 
   <text x="40" y="261" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12.5" font-weight="700" fill="#0A0A0A">NEW DELHI, INDIA  ·  WEB  ·  MOBILE  ·  CLOUD  ·  OPEN SOURCE</text>
 
-  <!-- Right Column: Brutalist Identity Stickers -->
+  <!-- Right Column: Brutalist Floating Identity Stickers -->
   <!-- Sticker 1 -->
   <g transform="translate(612, 70) rotate(2)">
     <rect x="6" y="6" width="234" height="58" fill="#0A0A0A"/>
-    <rect x="0" y="0" width="234" height="58" fill="#FDE047" stroke="#0A0A0A" stroke-width="3.5"/>
-    <text x="16" y="34" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="25" font-weight="900" fill="#0A0A0A">FULL-STACK</text>
-    <text x="16" y="50" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" fill="#0A0A0A">END-TO-END PRODUCT BUILDER</text>
+    <g class="float-1">
+      <rect x="0" y="0" width="234" height="58" fill="#FDE047" stroke="#0A0A0A" stroke-width="3.5"/>
+      <text x="16" y="34" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="25" font-weight="900" fill="#0A0A0A">FULL-STACK</text>
+      <text x="16" y="50" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" fill="#0A0A0A">END-TO-END PRODUCT BUILDER</text>
+    </g>
   </g>
 
   <!-- Sticker 2 -->
   <g transform="translate(604, 140) rotate(-1.5)">
     <rect x="6" y="6" width="238" height="58" fill="#0A0A0A"/>
-    <rect x="0" y="0" width="238" height="58" fill="#A3E635" stroke="#0A0A0A" stroke-width="3.5"/>
-    <text x="16" y="34" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="25" font-weight="900" fill="#0A0A0A">SHIPPING</text>
-    <text x="16" y="50" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" fill="#0A0A0A">WEB APPS · iOS · CLOUD APIS</text>
+    <g class="float-2">
+      <rect x="0" y="0" width="238" height="58" fill="#A3E635" stroke="#0A0A0A" stroke-width="3.5"/>
+      <text x="16" y="34" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="25" font-weight="900" fill="#0A0A0A">SHIPPING</text>
+      <text x="16" y="50" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" fill="#0A0A0A">WEB APPS · iOS · CLOUD APIS</text>
+    </g>
   </g>
 
   <!-- Sticker 3 -->
   <g transform="translate(614, 206) rotate(1)">
     <rect x="6" y="6" width="232" height="54" fill="#0A0A0A"/>
-    <rect x="0" y="0" width="232" height="54" fill="#FB7185" stroke="#0A0A0A" stroke-width="3.5"/>
-    <text x="16" y="32" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0A0A0A">★ 64+ OSS</text>
-    <text x="16" y="47" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" fill="#0A0A0A">OPEN SOURCE · COPILOTKEYREMAP</text>
+    <g class="float-3">
+      <rect x="0" y="0" width="232" height="54" fill="#FB7185" stroke="#0A0A0A" stroke-width="3.5"/>
+      <text x="16" y="32" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0A0A0A">★ 64+ OSS</text>
+      <text x="16" y="47" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" fill="#0A0A0A">OPEN SOURCE · COPILOTKEYREMAP</text>
+    </g>
   </g>
 </svg>

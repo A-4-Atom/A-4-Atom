@@ -1,4 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 296" width="900" height="296" role="img" aria-label="Featured Projects and Open Source">
+  <style>
+    .star-pulse {
+      animation: starGlow 1.8s ease-in-out infinite;
+    }
+    @keyframes starGlow {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.55; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .star-pulse { animation: none !important; }
+    }
+  </style>
+
   <!-- Section Header Pill -->
   <rect x="12" y="12" width="388" height="40" fill="#0A0A0A"/>
   <rect x="6" y="6" width="388" height="40" fill="#A3E635" stroke="#0A0A0A" stroke-width="3.5"/>
@@ -6,69 +19,75 @@
 
   <!-- Card 1: PaceLens -->
   <rect x="14" y="70" width="278" height="214" fill="#0A0A0A"/>
-  <rect x="6" y="62" width="278" height="214" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="4"/>
-  <rect x="6" y="62" width="278" height="48" fill="#67E8F9" stroke="#0A0A0A" stroke-width="4"/>
-  <text x="22" y="93" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="22" font-weight="900" fill="#0A0A0A">PaceLens</text>
-  <rect x="200" y="74" width="70" height="24" fill="#0A0A0A"/>
-  <text x="235" y="90" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="800" fill="#67E8F9">WEB APP</text>
+  <g>
+    <rect x="6" y="62" width="278" height="214" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="4"/>
+    <rect x="6" y="62" width="278" height="48" fill="#67E8F9" stroke="#0A0A0A" stroke-width="4"/>
+    <text x="22" y="93" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="22" font-weight="900" fill="#0A0A0A">PaceLens</text>
+    <rect x="200" y="74" width="70" height="24" fill="#0A0A0A"/>
+    <text x="235" y="90" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="800" fill="#67E8F9">WEB APP</text>
 
-  <text x="22" y="136" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0A0A0A">Racing-telemetry lap analysis</text>
-  <text x="22" y="155" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0A0A0A">parsed in-browser via Web</text>
-  <text x="22" y="174" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0A0A0A">Workers with zero uploads.</text>
-  <text x="22" y="196" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#333333">Fastify SAS URLs, Event Grid,</text>
-  <text x="22" y="213" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#333333">Cosmos DB TTL &amp; Bicep CI/CD.</text>
+    <text x="22" y="136" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0A0A0A">Racing-telemetry lap analysis</text>
+    <text x="22" y="155" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0A0A0A">parsed in-browser via Web</text>
+    <text x="22" y="174" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0A0A0A">Workers with zero uploads.</text>
+    <text x="22" y="196" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#333333">Fastify SAS URLs, Event Grid,</text>
+    <text x="22" y="213" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#333333">Cosmos DB TTL &amp; Bicep CI/CD.</text>
 
-  <!-- Stack Pills Card 1 -->
-  <rect x="22" y="232" width="60" height="26" fill="#0A0A0A"/>
-  <text x="52" y="249" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#FFFDF5">React</text>
-  <rect x="88" y="232" width="66" height="26" fill="#FDE047" stroke="#0A0A0A" stroke-width="2"/>
-  <text x="121" y="249" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#0A0A0A">Fastify</text>
-  <rect x="160" y="232" width="60" height="26" fill="#67E8F9" stroke="#0A0A0A" stroke-width="2"/>
-  <text x="190" y="249" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#0A0A0A">Azure</text>
-  <rect x="226" y="232" width="44" height="26" fill="#A3E635" stroke="#0A0A0A" stroke-width="2"/>
-  <text x="248" y="249" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#0A0A0A">TS</text>
+    <!-- Stack Pills Card 1 -->
+    <rect x="22" y="232" width="60" height="26" fill="#0A0A0A"/>
+    <text x="52" y="249" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#FFFDF5">React</text>
+    <rect x="88" y="232" width="66" height="26" fill="#FDE047" stroke="#0A0A0A" stroke-width="2"/>
+    <text x="121" y="249" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#0A0A0A">Fastify</text>
+    <rect x="160" y="232" width="60" height="26" fill="#67E8F9" stroke="#0A0A0A" stroke-width="2"/>
+    <text x="190" y="249" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#0A0A0A">Azure</text>
+    <rect x="226" y="232" width="44" height="26" fill="#A3E635" stroke="#0A0A0A" stroke-width="2"/>
+    <text x="248" y="249" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#0A0A0A">TS</text>
+  </g>
 
   <!-- Card 2: TicketDesk -->
   <rect x="315" y="70" width="278" height="214" fill="#0A0A0A"/>
-  <rect x="307" y="62" width="278" height="214" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="4"/>
-  <rect x="307" y="62" width="278" height="48" fill="#FDE047" stroke="#0A0A0A" stroke-width="4"/>
-  <text x="323" y="93" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="22" font-weight="900" fill="#0A0A0A">TicketDesk</text>
-  <rect x="503" y="74" width="68" height="24" fill="#0A0A0A"/>
-  <text x="537" y="90" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="800" fill="#FDE047">CLOUD</text>
+  <g>
+    <rect x="307" y="62" width="278" height="214" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="4"/>
+    <rect x="307" y="62" width="278" height="48" fill="#FDE047" stroke="#0A0A0A" stroke-width="4"/>
+    <text x="323" y="93" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="22" font-weight="900" fill="#0A0A0A">TicketDesk</text>
+    <rect x="503" y="74" width="68" height="24" fill="#0A0A0A"/>
+    <text x="537" y="90" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="800" fill="#FDE047">CLOUD</text>
 
-  <text x="323" y="136" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0A0A0A">Ticket lifecycle platform on</text>
-  <text x="323" y="155" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0A0A0A">Azure App Service with 4</text>
-  <text x="323" y="174" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0A0A0A">role-based auth tiers.</text>
-  <text x="323" y="196" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#333333">Secure Blob file streaming &amp;</text>
-  <text x="323" y="213" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#333333">sub-200ms Cosmos DB queries.</text>
+    <text x="323" y="136" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0A0A0A">Ticket lifecycle platform on</text>
+    <text x="323" y="155" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0A0A0A">Azure App Service with 4</text>
+    <text x="323" y="174" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0A0A0A">role-based auth tiers.</text>
+    <text x="323" y="196" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#333333">Secure Blob file streaming &amp;</text>
+    <text x="323" y="213" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#333333">sub-200ms Cosmos DB queries.</text>
 
-  <!-- Stack Pills Card 2 -->
-  <rect x="323" y="232" width="64" height="26" fill="#0A0A0A"/>
-  <text x="355" y="249" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#FFFDF5">.NET 8</text>
-  <rect x="393" y="232" width="84" height="26" fill="#67E8F9" stroke="#0A0A0A" stroke-width="2"/>
-  <text x="435" y="249" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#0A0A0A">Functions</text>
-  <rect x="483" y="232" width="86" height="26" fill="#FB7185" stroke="#0A0A0A" stroke-width="2"/>
-  <text x="526" y="249" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#0A0A0A">Cosmos DB</text>
+    <!-- Stack Pills Card 2 -->
+    <rect x="323" y="232" width="64" height="26" fill="#0A0A0A"/>
+    <text x="355" y="249" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#FFFDF5">.NET 8</text>
+    <rect x="393" y="232" width="84" height="26" fill="#67E8F9" stroke="#0A0A0A" stroke-width="2"/>
+    <text x="435" y="249" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#0A0A0A">Functions</text>
+    <rect x="483" y="232" width="86" height="26" fill="#FB7185" stroke="#0A0A0A" stroke-width="2"/>
+    <text x="526" y="249" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#0A0A0A">Cosmos DB</text>
+  </g>
 
   <!-- Card 3: CopilotKeyRemap -->
   <rect x="616" y="70" width="272" height="214" fill="#0A0A0A"/>
-  <rect x="608" y="62" width="272" height="214" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="4"/>
-  <rect x="608" y="62" width="272" height="48" fill="#FB7185" stroke="#0A0A0A" stroke-width="4"/>
-  <text x="622" y="92" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="18.5" font-weight="900" fill="#0A0A0A">CopilotKeyRemap</text>
-  <rect x="802" y="74" width="66" height="24" fill="#0A0A0A"/>
-  <text x="835" y="90" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#FDE047">★ 64+</text>
+  <g>
+    <rect x="608" y="62" width="272" height="214" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="4"/>
+    <rect x="608" y="62" width="272" height="48" fill="#FB7185" stroke="#0A0A0A" stroke-width="4"/>
+    <text x="622" y="92" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="18.5" font-weight="900" fill="#0A0A0A">CopilotKeyRemap</text>
+    <rect x="802" y="74" width="66" height="24" fill="#0A0A0A"/>
+    <text class="star-pulse" x="835" y="90" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#FDE047">★ 64+</text>
 
-  <text x="624" y="136" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0A0A0A">Open-source Windows utility</text>
-  <text x="624" y="155" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0A0A0A">restoring physical key remap</text>
-  <text x="624" y="174" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0A0A0A">for Copilot keys.</text>
-  <text x="624" y="196" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#333333">Built with Win32 API hooks &amp;</text>
-  <text x="624" y="213" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#333333">low-level scancode interceptors.</text>
+    <text x="624" y="136" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0A0A0A">Open-source Windows utility</text>
+    <text x="624" y="155" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0A0A0A">restoring physical key remap</text>
+    <text x="624" y="174" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0A0A0A">for Copilot keys.</text>
+    <text x="624" y="196" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#333333">Built with Win32 API hooks &amp;</text>
+    <text x="624" y="213" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#333333">low-level scancode interceptors.</text>
 
-  <!-- Stack Pills Card 3 -->
-  <rect x="624" y="232" width="84" height="26" fill="#0A0A0A"/>
-  <text x="666" y="249" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#FFFDF5">Win32 API</text>
-  <rect x="714" y="232" width="94" height="26" fill="#FDE047" stroke="#0A0A0A" stroke-width="2"/>
-  <text x="761" y="249" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#0A0A0A">AutoHotkey</text>
-  <rect x="814" y="232" width="52" height="26" fill="#A3E635" stroke="#0A0A0A" stroke-width="2"/>
-  <text x="840" y="249" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#0A0A0A">OSS</text>
+    <!-- Stack Pills Card 3 -->
+    <rect x="624" y="232" width="84" height="26" fill="#0A0A0A"/>
+    <text x="666" y="249" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#FFFDF5">Win32 API</text>
+    <rect x="714" y="232" width="94" height="26" fill="#FDE047" stroke="#0A0A0A" stroke-width="2"/>
+    <text x="761" y="249" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#0A0A0A">AutoHotkey</text>
+    <rect x="814" y="232" width="52" height="26" fill="#A3E635" stroke="#0A0A0A" stroke-width="2"/>
+    <text x="840" y="249" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800" fill="#0A0A0A">OSS</text>
+  </g>
 </svg>
