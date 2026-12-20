@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://vikaschauhan.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE-FDE047?style=for-the-badge&logo=vercel&logoColor=FDE047&labelColor=0A0A0A" alt="Portfolio" /></a>
-  <a href="YOUR_RESUME_LINK"><img src="https://img.shields.io/badge/RESUME-PDF-67E8F9?style=for-the-badge&logo=adobeacrobatreader&logoColor=67E8F9&labelColor=0A0A0A" alt="Resume" /></a>
+  <a href="https://drive.google.com/file/d/1QZATWasLlUCCgKDXpAUtWtLSF95L6QHV/view?usp=sharing"><img src="https://img.shields.io/badge/RESUME-PDF-67E8F9?style=for-the-badge&logo=adobeacrobatreader&logoColor=67E8F9&labelColor=0A0A0A" alt="Resume" /></a>
   <a href="https://linkedin.com/in/vikas-chauhan-dev"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-A3E635?style=for-the-badge&logo=linkedin&logoColor=A3E635&labelColor=0A0A0A" alt="LinkedIn" /></a>
   <a href="mailto:vikaschauhan2626@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY_HI-FB7185?style=for-the-badge&logo=gmail&logoColor=FB7185&labelColor=0A0A0A" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=a-4-atom&label=VIEWS&color=E11D48&labelColor=0A0A0A&style=for-the-badge" alt="Profile views" />
@@ -23,9 +23,9 @@
 </p>
 
 <p align="center">
-  <a href="YOUR_PACELENS_DEMO_URL"><img src="https://img.shields.io/badge/PACELENS-LIVE_DEMO-67E8F9?style=for-the-badge&labelColor=0A0A0A" alt="PaceLens Live Demo" /></a>
-  <a href="YOUR_TICKETDESK_DEMO_URL"><img src="https://img.shields.io/badge/TICKETDESK-LIVE_DEMO-FDE047?style=for-the-badge&labelColor=0A0A0A" alt="TicketDesk Live Demo" /></a>
-  <a href="YOUR_COPILOTKEYREMAP_REPO_URL"><img src="https://img.shields.io/badge/COPILOTKEYREMAP-★_64+_REPO-FB7185?style=for-the-badge&labelColor=0A0A0A" alt="CopilotKeyRemap Repository" /></a>
+  <a href="https://ashy-forest-0d942c800.8.azurestaticapps.net/"><img src="https://img.shields.io/badge/PACELENS-LIVE_DEMO-67E8F9?style=for-the-badge&labelColor=0A0A0A" alt="PaceLens Live Demo" /></a>
+  <a href="https://ticketdesk.azurewebsites.net/"><img src="https://img.shields.io/badge/TICKETDESK-LIVE_DEMO-FDE047?style=for-the-badge&labelColor=0A0A0A" alt="TicketDesk Live Demo" /></a>
+  <a href="https://github.com/A-4-Atom/CopilotKeyRemap"><img src="https://img.shields.io/badge/COPILOTKEYREMAP-★_64+_REPO-FB7185?style=for-the-badge&labelColor=0A0A0A" alt="CopilotKeyRemap Repository" /></a>
 </p>
 
 <br />
